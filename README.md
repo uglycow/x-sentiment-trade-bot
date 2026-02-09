@@ -2,6 +2,9 @@
 
 This project pulls recent posts from Twitter/X KOLs via an Apify Actor and analyzes sentiment using Gemini or local heuristics. This guide explains how to configure `config.yaml`, set the Gemini API token, control cache usage, and run test scripts.
 
+This project is a prototype built to test Spec Coding efficiency using AI tools. 
+It is a non-commercial demo and is not optimized for actual trading. Use the insights at your own risk; it is a showcase of AI coding potential, not a financial advisor.
+
 ## Configuration
 
 Config path: [`config.yaml`](file:///d:/github/uglycow/XTrendTradeBot/config.yaml)
