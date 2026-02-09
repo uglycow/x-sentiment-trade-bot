@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: xtrendtradebot
+Version: 0.0.1
+Summary: X Sentiment-Based Trading Bot
+Requires-Python: >=3.11
+Requires-Dist: PyYAML>=6.0.1
+Requires-Dist: google-generativeai>=0.6.0

@@ -1,0 +1,13 @@
+# Ignore local config with secrets
+config.yaml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Cache files
+cache/

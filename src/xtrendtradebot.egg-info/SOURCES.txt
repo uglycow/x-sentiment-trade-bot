@@ -1,0 +1,10 @@
+pyproject.toml
+src/xtrendbot/__init__.py
+src/xtrendbot/analyzer.py
+src/xtrendbot/scanner.py
+src/xtrendbot/strategy.py
+src/xtrendtradebot.egg-info/PKG-INFO
+src/xtrendtradebot.egg-info/SOURCES.txt
+src/xtrendtradebot.egg-info/dependency_links.txt
+src/xtrendtradebot.egg-info/requires.txt
+src/xtrendtradebot.egg-info/top_level.txt

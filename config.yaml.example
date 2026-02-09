@@ -1,0 +1,9 @@
+scanner:
+  cache_path: "cache/apify_cache.json"
+  apify:
+    actor_id: "YOUR_ACTOR_ID"
+    token: "YOUR_APIFY_TOKEN"
+
+analyzer:
+  model: "gemini-1.5-flash"
+  prompt_file: "prompt/gemini_prompt.txt"
